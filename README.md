@@ -173,3 +173,11 @@ it into MEM2 and starts it.
 MAME is distributed under the GNU General Public Licence, version 2 or later
 (individual source files are BSD-3-Clause or GPL-2.0+); see `LICENSE` and
 `mame/COPYING`. The Wii OSD files are BSD-3-Clause.
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
