@@ -578,6 +578,13 @@ int main(int argc, char *argv[])
 		wii_debug_log("MAME4Wii " MAME4WII_VERSION " debug log\n");
 	}
 
+	// after a crash, ask whether to send the report (nothing is sent unless A is pressed)
+	{
+		WIIUPDATE_SetAppPath((argc > 0) ? argv[0] : nullptr);
+		WIIUPDATE_CrashInit("MAME4Wii", MAME4WII_VERSION, "https://3415f68285ba101be9888ef041fa1427@o107347.ingest.us.sentry.io/4512624652255232", nullptr);
+		WIIUPDATE_CrashConsole([] () -> u32 { INPUT_Update(); return INPUT_ButtonsDown(); });
+	}
+
 	// check GitHub for a newer release (skip by creating "noupdatecheck" in the base folder)
 	{
 		struct stat st;
